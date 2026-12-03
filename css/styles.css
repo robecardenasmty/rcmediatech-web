@@ -38,7 +38,7 @@ html{scroll-behavior:smooth}
 .pil-hot:hover,.pil-hot:focus-visible{background:rgba(255,255,255,.16);transform:scale(1.03)}.pil-hot:focus-visible{outline:3px solid #F4F5F0;outline-offset:6px}
 @keyframes pilRing{0%{box-shadow:0 0 0 0 rgba(205,255,0,.7)}70%{box-shadow:0 0 0 24px rgba(205,255,0,0)}100%{box-shadow:0 0 0 0 rgba(205,255,0,0)}}
 @keyframes pilEndIn{from{opacity:0}to{opacity:1}}
-.pil-mini{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;min-width:44px;padding:0 16px;box-sizing:border-box;border-radius:999px;border:1px solid rgba(244,245,240,.28);background:rgba(10,11,13,.66);color:#F4F5F0;cursor:pointer;font:600 14px Inter,sans-serif;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);transition:border-color .2s,background .2s}
+.pil-mini{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;min-width:44px;padding:0 16px;box-sizing:border-box;border-radius:999px;border:1px solid rgba(244,245,240,.28);background:rgba(10,11,13,.82);color:#F4F5F0;cursor:pointer;font:600 14px Inter,sans-serif;transition:border-color .2s,background .2s}
 .pil-mini:hover{border-color:#CDFF00;background:rgba(10,11,13,.86)}
 @container pstage (max-width:600px){.pil-lbl,.pil-kick{display:none !important}.pil-mini{padding:0 12px}}
 .f-in{width:100%;height:52px;box-sizing:border-box;padding:0 16px;border-radius:14px;border:1px solid #2E343D;background:#0A0B0D;color:#F4F5F0;font:500 16px Inter,sans-serif;outline:none;transition:border-color .2s,box-shadow .2s}
@@ -59,3 +59,6 @@ textarea.f-in{height:auto;min-height:124px;padding:14px 16px;line-height:1.5;res
 html{scroll-padding-top:76px}
 @media (max-width:640px){.site-nav{display:none !important}}
 @media (max-width:420px){.hdr-word{display:none !important}}
+/* Con una ventana abierta: lo de atrás se queda quieto para que el video corra fluido */
+.rc-lock body *:not([role=dialog]):not([role=dialog] *){animation-play-state:paused !important}
+.rc-lock header{backdrop-filter:none !important;-webkit-backdrop-filter:none !important}
